@@ -38,3 +38,6 @@ npm-debug.log*
 
 # Scratchpad for agent-generated PR descriptions
 pr-description.md
+
+# Local Claude Code worktrees
+.claude/worktrees/
